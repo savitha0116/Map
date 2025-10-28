@@ -1,0 +1,61 @@
+import java.util.HashSet;
+import java.util.Set;
+
+public class Hashtags {
+    public static void main(String[] args) {
+        Set<String> list = new HashSet<String>();
+        list.add("savitha");
+        list.add("Aishu");
+        list.add("fiorella");
+        list.remove("fiorella");
+
+        list.forEach(System.out::println); 
+    }
+}
+
+
+
+
+
+
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class MapExample {
+    public static void main(String[] args) {
+         Map<String, Integer> data = new HashMap<>();
+        data.put("Apple", 20);
+        data.put("Banana", 10);
+        data.put("Orange", 8);
+for (Map.Entry<String, Integer> entry : data.entrySet()) {
+System.out.println("Key: " + entry.getKey() + " | Value: " + entry.getValue());
+        }
+    }
+}
+
+
+
+
+
+
+
+
+package collections;
+import java.util.ArrayList;
+import java.util.List;
+
+public class StudentList {
+    public static void main(String[] args) {
+        List<Object> students = new ArrayList<Object>();
+
+        students.add("Roll No: 2345");
+        students.add("Name: Savitha");
+        students.add("Roll No: 2346");
+        students.add("Name: Fiorella");
+
+        for (Object detail : students) {
+            System.out.println(detail);
+        }
+    }
+}
